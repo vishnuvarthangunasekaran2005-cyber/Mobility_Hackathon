@@ -1,0 +1,37 @@
+{
+  "model_name": "Gradient-Ensemble Random Forest (Failure Risk Classifier)",
+  "model_version": "2.1.0-sim-trained",
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "roc_auc": 1.0,
+  "training_sample_count": 2800,
+  "test_sample_count": 700,
+  "confusion_matrix": [
+    [
+      518,
+      0
+    ],
+    [
+      0,
+      182
+    ]
+  ],
+  "feature_importance": {
+    "engine_temp": 0.0681,
+    "rpm": 0.0164,
+    "vibration": 0.166,
+    "battery_voltage": 0.1169,
+    "engine_load": 0.0159,
+    "fuel_consumption": 0.028,
+    "coolant_temp": 0.1152,
+    "oil_condition": 0.2389,
+    "temp_deviation": 0.0641,
+    "vibration_load_ratio": 0.0047,
+    "thermal_stress_index": 0.0389,
+    "voltage_stability": 0.127
+  },
+  "trained_at": "2026-11-28T03:57:13.744835",
+  "note": "Genuinely trained and evaluated on stratified split."
+}
